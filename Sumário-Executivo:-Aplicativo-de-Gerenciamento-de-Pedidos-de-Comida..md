@@ -12,19 +12,33 @@ O Aplicativo de Gerenciamento de Pedidos de Comida tem como principais objetivos
 
 ##  Funcionalidades Principais:
 
-**Ampla Seleção de Restaurantes:** O aplicativo reúne uma extensa gama de restaurantes, abrangendo diferentes cozinhas e estilos gastronômicos, proporcionando aos usuários uma ampla variedade de opções.
+**Ampla Seleção de Restaurantes:** 
 
-**Navegação Intuitiva e Busca Avançada:** A interface do usuário foi projetada para ser intuitiva e amigável, permitindo que os clientes naveguem pelos menus dos restaurantes de maneira simples. A busca avançada facilita a localização de pratos específicos ou tipos de culinária.
+O aplicativo reúne uma gama de restaurantes, abrangendo diferentes cozinhas e estilos gastronômicos, proporcionando aos usuários uma ampla variedade de opções.
 
-**Personalização de Pedidos:** Os clientes podem personalizar seus pedidos de acordo com preferências individuais, adicionando ou removendo ingredientes e selecionando opções de tamanho.
+**Navegação Intuitiva e Busca Avançada:** 
 
-**Rastreamento de Pedidos em Tempo Real:** Os clientes podem acompanhar o status de seus pedidos em tempo real, desde o momento em que são preparados até a entrega final, proporcionando transparência e reduzindo a ansiedade.
+A interface do usuário foi projetada para ser intuitiva e amigável, permitindo que os clientes naveguem pelos menus dos restaurantes de maneira simples. A busca avançada facilita a localização de pratos específicos ou tipos de culinária.
 
-**Opções de Pagamento Seguro e Flexível:** O aplicativo oferece diversas opções de pagamento seguras, incluindo cartões de crédito, débito e carteiras digitais, garantindo uma experiência de pagamento conveniente e protegida.
+**Personalização de Pedidos:** 
 
-**Avaliações e Comentários:** Os clientes podem avaliar restaurantes e entregadores e deixar comentários sobre suas experiências, promovendo a transparência e ajudando outros usuários a tomar decisões informadas.
+Os clientes podem personalizar seus pedidos de acordo com preferências individuais, adicionando ou removendo ingredientes e selecionando opções de tamanho.
 
-**Perfil de Entregadores:** Os entregadores podem criar perfis, gerenciar sua disponibilidade e aceitar pedidos de entrega, otimizando o processo de logística.
+**Rastreamento de Pedidos em Tempo Real:** 
+
+Os clientes podem acompanhar o status de seus pedidos em tempo real, desde o momento em que são preparados até a entrega final, proporcionando transparência e reduzindo a ansiedade.
+
+**Opções de Pagamento Seguro e Flexível:** 
+
+O aplicativo oferece diversas opções de pagamento seguras, incluindo cartões de crédito, débito e carteiras digitais, garantindo uma experiência de pagamento conveniente e protegida.
+
+**Avaliações e Comentários:** 
+
+Os clientes podem avaliar restaurantes e entregadores e deixar comentários sobre suas experiências, promovendo a transparência e ajudando outros usuários a tomar decisões informadas.
+
+**Perfil de Entregadores:**
+
+Os entregadores podem criar perfis, gerenciar sua disponibilidade e aceitar pedidos de entrega, otimizando o processo de logística.
 
 ## Metodologia Ágil para Desenvolvimento do Projeto:
 
