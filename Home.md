@@ -1,0 +1,5 @@
+# Sistema de Gerenciamento de Pedidos de Comida
+
+Nossa proposta visa desenvolver um aplicativo de gerenciamento de pedidos de comida, que conectará restaurantes e clientes de forma eficiente e conveniente. O aplicativo proporcionará uma experiência aprimorada para fazer pedidos, acompanhar o status dos pedidos em tempo real e facilitar a comunicação entre os restaurantes e os clientes.
+
+Na era digital em que vivemos, a tecnologia está transformando todos os aspectos da nossa vida, incluindo a forma como pedimos e desfrutamos de comida. O Sistema de Gerenciamento de Pedidos de Comida é uma inovação que visa simplificar e aprimorar a maneira como interagimos com restaurantes, realizamos pedidos e acompanhamentos de refeições. Este sistema é uma resposta às demandas crescentes por eficiência, conveniência e personalização no setor de alimentos e serviços.
